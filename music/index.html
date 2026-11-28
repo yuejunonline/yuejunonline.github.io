@@ -1,0 +1,790 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/favicon.ico">
+  <link rel="icon" href="/img/favicon.ico">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="跑路">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="&#x2F;* 确保 Banner 区域支持过渡层绝对定位，但不干扰内部文字布局 *&#x2F;   .banner {     position: relative !important;     overflow: hidden;   }      &#x2F;* 过渡层：实现毛玻璃+缩放效果，z-index 保持最低，绝不遮盖标题 *&#x2F;   .banner-transition-overlay {     p">
+<meta property="og:type" content="website">
+<meta property="og:title" content="音乐空间">
+<meta property="og:url" content="https://blog.friend8.online/music/index.html">
+<meta property="og:site_name" content="我的简单生活">
+<meta property="og:description" content="&#x2F;* 确保 Banner 区域支持过渡层绝对定位，但不干扰内部文字布局 *&#x2F;   .banner {     position: relative !important;     overflow: hidden;   }      &#x2F;* 过渡层：实现毛玻璃+缩放效果，z-index 保持最低，绝不遮盖标题 *&#x2F;   .banner-transition-overlay {     p">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://img.friend8.online/2026/04/2fbb7f6dedf6df1f5d862edeea73298f.jpg">
+<meta property="article:published_time" content="2026-11-28T13:04:57.799Z">
+<meta property="article:modified_time" content="2026-11-28T13:04:57.799Z">
+<meta property="article:author" content="跑路">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://img.friend8.online/2026/04/2fbb7f6dedf6df1f5d862edeea73298f.jpg">
+  
+  
+  
+  <title>音乐空间 - 我的简单生活</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="https://music.friend8.online/APlayer.min.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"blog.friend8.online","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 8.1.1"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 60vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>简单生活</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/music/" target="_self">
+                <i class="iconfont icon-music"></i>
+                <span>音乐</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="https://type-words-omega.vercel.app/" target="_self">
+                <i class="iconfont icon-code"></i>
+                <span>打字机</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/" target="_self">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-tags-fill"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/music/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-music"></i>
+                  <span>音乐</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="https://type-words-omega.vercel.app/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-code"></i>
+                  <span>打字机</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/links/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-link-fill"></i>
+                  <span>友链</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('https://img.friend8.online/2026/04/2fbb7f6dedf6df1f5d862edeea73298f.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="音乐空间"></span>
+          
+        </div>
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      <div class="container nopadding-x-md">
+        <div id="board"
+          >
+          
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-md-10 m-auto">
+                
+
+<article class="page-content">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aplayer/1.10.1/APlayer.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aplayer/1.10.1/APlayer.min.js"></script>
+
+<style>
+  /* 确保 Banner 区域支持过渡层绝对定位，但不干扰内部文字布局 */
+  .banner {
+    position: relative !important;
+    overflow: hidden;
+  }
+  
+  /* 过渡层：实现毛玻璃+缩放效果，z-index 保持最低，绝不遮盖标题 */
+  .banner-transition-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    pointer-events: none;
+    z-index: 1;           /* 低于所有 Banner 原有内容（标题、遮罩等） */
+    opacity: 1;
+    filter: blur(0px) scale(1);
+    transition: all 3.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: opacity, filter, transform;
+  }
+  
+  /* 退出效果：模糊+放大+淡出 */
+  .banner-transition-overlay.exit-effect {
+    filter: blur(30px) scale(1.08);
+    opacity: 0;
+  }
+  
+  /* 关键：不再对 .banner .container 等做任何 position/z-index 覆盖，让主题原有样式生效 */
+  /* 这样标题就会按照主题默认布局居中显示，不会跑到导航栏上方 */
+  
+  /* 播放器卡片样式（仅美化，不改变主题色） */
+  #aplayer {
+    margin: 30px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+  }
+  /* 强制 APlayer 主题色为原本的 #12b7f5 */
+  .aplayer .aplayer-info .aplayer-controller .aplayer-bar-wrap .aplayer-bar .aplayer-played {
+    background-color: #12b7f5 !important;
+  }
+  .aplayer .aplayer-info .aplayer-controller .aplayer-time .aplayer-icon path {
+    fill: #12b7f5 !important;
+  }
+  .aplayer .aplayer-list ol li.aplayer-list-light {
+    background: #e9f5ff !important;
+  }
+  .aplayer .aplayer-list ol li.aplayer-list-light span {
+    color: #12b7f5 !important;
+  }
+</style>
+
+<div id="aplayer"></div>
+
+<script>
+  (function() {
+    // ---------- 歌曲数据 ----------
+    const rawSongs = [
+      {
+        name: '蒲公英的约定',
+        artist: '周杰伦',
+        url: 'https://music.friend8.online/2026/04/56f71d09c684877d7ef94553721e3151.mp3',
+        cover: 'https://img.friend8.online/2026/04/0c0785fdfd16d21333bd9ac9beb890f0.jpg',
+        lrc: 'https://music.friend8.online/2026/04/d454818cd6c25162d26bb37e81bbd30b.lrc'
+      },
+      {
+        name: '杀死那个石家庄人',
+        artist: '万能青年旅店',
+        url: 'https://music.friend8.online/2026/04/4011136f4ea9c2fc8b591123a73a3b7a.mp3',
+        cover: 'https://img.friend8.online/2026/04/cb5de8ccd54c90033a1cfb222718f0f1.jpg',
+        lrc: ''
+      },
+      
+      { name: 'Давай за',
+        artist: '柳拜乐队',
+        url: 'https://music.friend8.online/2026/04/b59e82ab925b1721e64df1cd79279708.mp3', 
+        cover: 'https://img.friend8.online/2026/04/f6358dfd2393df34307939060e956a17.jpg', lrc: ''
+      },
+      // 占位歌曲（无真实链接会自动过滤）
+      { name: '山海', artist: '草东没有派对', url: '', cover: '', lrc: '' },
+      { name: '平凡之路', artist: '朴树', url: '', cover: '', lrc: '' }
+    ];
+
+    // 过滤有效歌曲
+    const songs = rawSongs.filter(s => s.url && s.url.trim() !== '');
+    if (songs.length === 0) {
+      songs.push({
+        name: '示例音乐',
+        artist: 'Music Space',
+        url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
+        cover: 'https://picsum.photos/id/104/300/300',
+        lrc: ''
+      });
+    }
+
+    const DEFAULT_BANNER = 'https://img.friend8.online/2026/04/2fbb7f6dedf6df1f5d862edeea73298f.jpg';
+    
+    // 预加载封面
+    songs.forEach(song => {
+      if (song.cover && song.cover.trim()) {
+        const img = new Image();
+        img.src = song.cover;
+      }
+    });
+
+    // ---------- 获取 Banner 并保留其原始背景样式 ----------
+    const banner = document.querySelector('.banner');
+    if (!banner) {
+      console.warn('未找到 .banner 元素，请检查主题');
+      return;
+    }
+    // 确保 Banner 为相对定位（用于过渡层绝对定位）
+    if (getComputedStyle(banner).position === 'static') {
+      banner.style.position = 'relative';
+    }
+    
+    // 读取 Banner 当前的背景尺寸和位置（保证封面图与原图显示一致）
+    let bgSize = getComputedStyle(banner).backgroundSize;
+    let bgPosition = getComputedStyle(banner).backgroundPosition;
+    if (bgSize === 'auto' || bgSize === 'auto auto') bgSize = 'cover';
+    if (bgPosition === '0% 0%' || bgPosition === 'auto') bgPosition = 'center';
+    
+    // 创建过渡层
+    let overlay = banner.querySelector('.banner-transition-overlay');
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.className = 'banner-transition-overlay';
+      banner.appendChild(overlay);
+    }
+    overlay.style.backgroundSize = bgSize;
+    overlay.style.backgroundPosition = bgPosition;
+    
+    // 初始化 Banner 背景（使用 Front-matter 中的图片）
+    banner.style.backgroundImage = `url("${DEFAULT_BANNER}")`;
+    banner.style.backgroundSize = bgSize;
+    banner.style.backgroundPosition = bgPosition;
+    overlay.style.backgroundImage = 'none';
+    overlay.classList.remove('exit-effect');
+    
+    let currentBg = DEFAULT_BANNER;
+    let isSwitching = false;
+    
+    // ---------- 幻灯片切换（毛玻璃 + 缩放，时长 3.5 秒）----------
+    function switchBannerTo(newImageUrl) {
+      if (!newImageUrl || newImageUrl === currentBg) return;
+      if (isSwitching) return;
+      
+      const targetUrl = newImageUrl.trim();
+      isSwitching = true;
+      
+      // 1. 将过渡层背景设置为当前 Banner 正在显示的图片（旧图）
+      overlay.style.backgroundImage = banner.style.backgroundImage;
+      // 2. 移除退出效果类，重置状态
+      overlay.classList.remove('exit-effect');
+      // 强制重绘
+      void overlay.offsetHeight;
+      
+      // 3. 更换 Banner 本身的背景为新图（此时被过渡层完全遮住）
+      banner.style.backgroundImage = `url("${targetUrl}")`;
+      
+      // 4. 下一帧添加退出效果类：触发 3.5 秒的模糊 + 放大 + 淡出动画
+      requestAnimationFrame(() => {
+        overlay.classList.add('exit-effect');
+      });
+      
+      // 5. 动画结束后清理过渡层背景
+      const onFinish = () => {
+        overlay.style.backgroundImage = '';
+        overlay.classList.remove('exit-effect');
+        isSwitching = false;
+        currentBg = targetUrl;
+        overlay.removeEventListener('transitionend', onFinish);
+      };
+      overlay.addEventListener('transitionend', onFinish);
+      // 安全后备：3.6 秒后强制复位
+      setTimeout(() => {
+        if (isSwitching) {
+          overlay.style.backgroundImage = '';
+          overlay.classList.remove('exit-effect');
+          isSwitching = false;
+          currentBg = targetUrl;
+        }
+      }, 3600);
+    }
+    
+    // ---------- 初始化 APlayer（主题色恢复 #12b7f5）----------
+    let ap;
+    const container = document.getElementById('aplayer');
+    if (!container) return;
+    
+    ap = new APlayer({
+      container: container,
+      autoplay: false,
+      theme: '#12b7f5',
+      lrcType: 3,
+      listMaxHeight: '450px',
+      audio: songs.map(s => ({
+        name: s.name,
+        artist: s.artist,
+        url: s.url,
+        cover: (s.cover && s.cover.trim()) ? s.cover : DEFAULT_BANNER,
+        lrc: s.lrc || ''
+      }))
+    });
+    
+    // 监听列表切换 → 更换 Banner 封面
+    ap.on('listswitch', (data) => {
+      if (data && data.index !== undefined && ap.list.audios[data.index]) {
+        const newCover = ap.list.audios[data.index].cover;
+        switchBannerTo(newCover || DEFAULT_BANNER);
+      }
+    });
+    
+    ap.on('play', () => {
+      const idx = ap.list.index;
+      const cover = ap.list.audios[idx].cover;
+      if (cover) switchBannerTo(cover);
+    });
+    
+    // 封面加载失败时替换默认图
+    function fixBrokenCovers() {
+      if (!ap) return;
+      ap.list.audios.forEach((audio, idx) => {
+        if (audio.cover && audio.cover !== DEFAULT_BANNER) {
+          const testImg = new Image();
+          testImg.onerror = () => {
+            ap.list.audios[idx].cover = DEFAULT_BANNER;
+            if (ap.list.index === idx) switchBannerTo(DEFAULT_BANNER);
+            if (ap.template && ap.template.updateList) ap.template.updateList();
+          };
+          testImg.src = audio.cover;
+        }
+      });
+    }
+    setTimeout(fixBrokenCovers, 500);
+  })();
+</script>
+
+  
+
+</article>
+
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+      <div style="margin-bottom: 10px;">
+  <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a>
+  <i class="iconfont icon-love" style="color: #ff5252;"></i>
+  <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a>
+</div>
+
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+  
+<script src="https://music.friend8.online/APlayer.min.js"></script>
+<script src="/js/fireworks.js"></script>
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
